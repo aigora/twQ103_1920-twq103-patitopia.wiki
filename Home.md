@@ -1,5 +1,12 @@
 ![](https://github.com/aigora/twQ103_1920-twq103-patitopia/blob/master/logo.png)
-# Objetivos iniciales
+##  Objetivos iniciales
+El usuario introducirá sus datos para crearse una cuenta en la tienda online 
+El usuario puede personalizar y comprar patitos de goma, o escoger y comprar entre los que ya existen en la tienda. Introduce su tarjeta de crédito y le sale el saldo que tiene disponible para comprar. 
+Al final de la compra podrá ver su saldo restante, y cuanto tardará en llegarle el producto a su domicilio después de introducirlo (su domicilio)
+## Objetivos realizados 
+El usuario introducirá sus datos para crearse una cuenta en la tienda online 
+El usuario puede personalizar y comprar patitos de goma, o escoger y comprar entre los que ya existen en la tienda. Introduce su tarjeta de crédito y le sale el saldo que tiene disponible para comprar. 
+
 
 # Guía de uso
 El programa empieza con un menú principal donde se pueden ver las distintas opciones a escoger
@@ -17,7 +24,7 @@ Una vez registrado o iniciado sesión, saldrá una pantalla donde se tendrán qu
 IMPORTANTE: los datos de la tarjeta deben introducirse en mayúsculas.
 ![](https://github.com/aigora/twQ103_1920-twq103-patitopia/blob/master/datos%20tarjeta.jpg)
 
-Tras haber introducido los datos de la tarjeta correctamente, saldrá las pestaña con la lista de los patos disponibes que se pueden comprar:
+Tras haber introducido los datos de la tarjeta correctamente, saldrá las pestaña con la lista de los patos disponibles que se pueden comprar:
 ![](https://github.com/aigora/twQ103_1920-twq103-patitopia/blob/master/lista%20patos.jpg)
 Se introducirá un numero del patito del que se quiere ver información:
 ![](https://github.com/aigora/twQ103_1920-twq103-patitopia/blob/master/ejemplo%20escoger%20pato.jpg)
