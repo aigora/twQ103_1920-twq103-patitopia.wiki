@@ -28,6 +28,7 @@ Tras haber introducido los datos de la tarjeta correctamente, saldrá las pesta�
 Se introducirá un numero del patito del que se quiere ver información:
 ![](https://github.com/aigora/twQ103_1920-twq103-patitopia/blob/master/ejemplo%20escoger%20pato.jpg)
 A partir de aquí, solo se tendrá que responder a las preguntas que se van a ir mostrando en pantalla para comprar o no un pato, y cuántos se quieres comprar de cada tipo.
+Al finalizar la compra de un patito, se podrá volver para comprar más, o se podrá ir a la ventana de confirmación. En esta ventana saldrá una lista con los patitos y el número de estos deseados, y se preguntará si se quiere confirmar la compra, o vaciar la cesta y volver a empezar la selección:
 ![](https://github.com/aigora/twQ103_1920-twq103-patitopia/blob/master/cesta%20de%20la%20compra.jpg)
 
 Una vez confirmada la compra, se procederá a introducir los datos de la dirección a la que se quieren enviar los patos:
