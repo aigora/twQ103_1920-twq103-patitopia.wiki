@@ -1,4 +1,4 @@
-![](https://github.com/aigora/twQ103_1920-twq103-patitopia/blob/master/logo.png)
+             ![](https://github.com/aigora/twQ103_1920-twq103-patitopia/blob/master/logo.png)
 
 ## Objetivos realizados 
 El usuario introducirá sus datos para crearse una cuenta en la tienda online 
@@ -43,9 +43,10 @@ Para el programa se han utilizado dos ficheros:
 2. Patitos: en este fichero tenemos la lista de todos los patitos disponibles
 ![](https://github.com/aigora/twQ103_1920-twq103-patitopia/blob/master/fichero%20patitos.jpg)
 3. Países: en este fichero está la lista de países disponibles para la entrega de los patos que se quieren comprar.
+
 ![](https://github.com/aigora/twQ103_1920-twq103-patitopia/blob/master/fichero%20paises.jpg)
 
-
+# Algunos elementos extra
 Algunos elementos introducidos, que no se han visto en el temario de la asignatura incluyen:
 - Cambio del color del texto:
 Para ello, hemos añadido la librería `#include <stdlib.h>` , y dentro del main hemos incluido `system("color 06");`
