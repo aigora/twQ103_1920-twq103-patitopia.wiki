@@ -1,4 +1,4 @@
-             ![](https://github.com/aigora/twQ103_1920-twq103-patitopia/blob/master/logo.png)
+![](https://github.com/aigora/twQ103_1920-twq103-patitopia/blob/master/logo.png)
 
 ## Objetivos realizados 
 El usuario introducirá sus datos para crearse una cuenta en la tienda online 
