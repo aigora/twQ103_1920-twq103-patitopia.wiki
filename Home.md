@@ -44,7 +44,7 @@ Al finalizar la compra de un patito, se podrá volver para comprar más, o se po
 
 Una vez confirmada la compra, se procederá a introducir los datos de la dirección a la que se quieren enviar los patos:
 
-![](https://github.com/aigora/twQ103_1920-twq103-patitopia/blob/master/entrega%20pedido.jpg)
+![](https://github.com/aigora/twQ103_1920-twq103-patitopia/blob/master/pedido.jpg)
 
 Una vez se hay terminado la compra se mostrará una pantalla final con una despedida y un logo final:
 
